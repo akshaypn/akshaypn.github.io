@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:58:49.478Z",
+  "updatedAt": "2026-12-21T11:54:05.326Z",
   "source": "https://huggingface.co/qvac",
   "note": "Downloads are Hugging Face monthly-download snapshots, not unique users.",
   "artifacts": [
@@ -36,7 +36,7 @@
         }
       ],
       "stats": {
-        "downloads": 696,
+        "downloads": 658,
         "likes": 12,
         "lastModified": "2026-11-06T15:19:15.000Z",
         "license": "apache-2.0",
@@ -80,7 +80,7 @@
         }
       ],
       "stats": {
-        "downloads": 2473,
+        "downloads": 2319,
         "likes": 7,
         "lastModified": "2026-11-04T11:41:16.000Z",
         "license": "apache-2.0",
@@ -124,7 +124,7 @@
         }
       ],
       "stats": {
-        "downloads": 939,
+        "downloads": 940,
         "likes": 17,
         "lastModified": "2026-11-06T15:21:56.000Z",
         "license": "apache-2.0",
@@ -168,7 +168,7 @@
         }
       ],
       "stats": {
-        "downloads": 3086,
+        "downloads": 4192,
         "likes": 11,
         "lastModified": "2026-11-04T11:41:20.000Z",
         "license": "apache-2.0",
@@ -208,7 +208,7 @@
         }
       ],
       "stats": {
-        "downloads": 57,
+        "downloads": 47,
         "likes": 11,
         "lastModified": "2025-11-18T15:03:44.000Z",
         "license": "apache-2.0",
@@ -248,7 +248,7 @@
         }
       ],
       "stats": {
-        "downloads": 44,
+        "downloads": 32,
         "likes": 3,
         "lastModified": "2025-12-16T14:49:40.000Z",
         "license": "apache-2.0",
@@ -288,7 +288,7 @@
         }
       ],
       "stats": {
-        "downloads": 43,
+        "downloads": 27,
         "likes": 3,
         "lastModified": "2025-12-16T14:49:39.000Z",
         "license": "apache-2.0",
@@ -328,7 +328,7 @@
         }
       ],
       "stats": {
-        "downloads": 69,
+        "downloads": 51,
         "likes": 2,
         "lastModified": "2025-12-16T14:49:38.000Z",
         "license": "apache-2.0",
@@ -372,7 +372,7 @@
         }
       ],
       "stats": {
-        "downloads": 786,
+        "downloads": 799,
         "likes": 10,
         "lastModified": "2025-12-11T14:09:11.000Z",
         "license": "cc-by-nc-4.0",
@@ -416,7 +416,7 @@
         }
       ],
       "stats": {
-        "downloads": 6357,
+        "downloads": 1893,
         "likes": 9,
         "lastModified": "2025-12-17T09:18:42.000Z",
         "license": "cc-by-nc-4.0",
@@ -424,7 +424,7 @@
         "languages": [
           "en"
         ],
-        "repositoryBytes": 3209413618707
+        "repositoryBytes": 3208973848325
       }
     },
     {
@@ -460,7 +460,7 @@
         }
       ],
       "stats": {
-        "downloads": 375,
+        "downloads": 483,
         "likes": 5,
         "lastModified": "2026-04-16T12:35:41.000Z",
         "license": "apache-2.0",
@@ -504,7 +504,7 @@
         }
       ],
       "stats": {
-        "downloads": 459,
+        "downloads": 478,
         "likes": 4,
         "lastModified": "2026-03-17T19:54:12.000Z",
         "license": "apache-2.0",
